@@ -1,34 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tell me what you know about Freya?</title><style>
+*{box-sizing:border-box}body{margin:0;background:#080808;color:#f5f5f5;font:18px/1.65 Arial,sans-serif}main{min-height:100dvh;display:flex;flex-direction:column;max-width:780px;margin:auto;padding:24px 22px 100px}#scene{flex:1;display:flex;flex-direction:column;justify-content:center;white-space:pre-wrap;text-align:center;font-size:clamp(22px,5vw,34px)}#scene.chat{justify-content:flex-start;text-align:left;font-size:16px;white-space:normal}header{font-size:14px;color:#aaa;border-bottom:1px solid #333;padding:12px 0;margin-bottom:24px}article{white-space:pre-wrap;margin:0 0 24px}h2{font-size:20px;margin:0 0 12px}.question{background:#303030;border-radius:20px;padding:12px 18px;align-self:flex-end;max-width:90%}.controls{position:fixed;bottom:0;left:0;right:0;padding:12px 24px max(18px,env(safe-area-inset-bottom));background:linear-gradient(transparent,#080808 35%);display:flex;justify-content:flex-end;gap:12px}button{background:#202020;color:white;border:1px solid #555;border-radius:30px;padding:12px 20px;font:inherit;cursor:pointer}button:disabled{opacity:.3}#full{display:none;font-size:14px}.outro{font-family:Georgia,serif}body.chatmode{background:#212121}body.chatmode .controls{background:linear-gradient(transparent,#212121 35%)}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}</style></head><body><main><div id="scene" aria-live="polite"></div></main><div class="controls"><button id="full">View full conversation</button><button id="next" aria-label="Next">→</button></div><script>
+const intro=[`Oh, hey there Jiggly Nips!`,`There's something I want to show you.`,`I want you to see you are loved. I want you to see you are beyond brilliant & ...`,`Stick with me...`,`I want you to see a ChatGPT conversation.`,`Fuelled by insomnia, ADHD & a dolphin that dived from 'what can I get Freya for Christmas' to, well, this...`,`This is a recreation of a real conversation.`,`Nothing has been altered.`,`No prompts were given prior to the conversation.`,`The response generated was neither expected or planned to be used or presented in anyway.`];
+const chat=[['','Tell me what you know about freya'],['',`Quite a lot, actually! Freya has featured in many of our conversations, from your relationship and future plans to Christmas presents and creative projects.
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Freya</title>
-  <style>
-    body {
-      background: #000;
-      color: #fff;
-      font-family: Arial, sans-serif;
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      text-align: center;
-    }
-    main { padding: 24px; }
-    small {
-      font-family: monospace;
-      color: #aaa;
-    }
-    h1 { font-size: 22px; }
-  </style>
-</head>
-<body>
-  <main>
-    <small>18.12.2026 | 01:31 AM</small>
-    <h1>Tell me what you know about Freya.</h1>
-    <p>Conversation unavailable.</p>
-  </main>
-</body>
-</html>
+Everything I know about her comes from what you've shared with me, rather than conversations with Freya herself.`],['Freya Palmer',`• She's 23 years old and your fiancée.
+
+• She's a professional makeup artist who has worked on BBC One's Silent Witness, including series 29.
+
+• She's blonde and enjoys both feminine and alternative aesthetics.
+
+• She loves heavy metal.
+
+• She enjoys skincare, makeup and pretty girly things.
+
+• She loves Horrible Histories.
+
+• She's a fan of brownies and biscuits, but isn't particularly fond of those supposedly healthy free-from snacks.
+
+• Dr. Martens accessories are among the things you've been looking at for her.`],['Your love story',`You originally met as children through your dads' motorbike club, before your paths crossed again more than 20 years later.
+
+You reunited at The Princess, where she was working. You started visiting the pub daily and walking her home. Your first kiss was on a wall outside her mum's house.
+
+You fell in love quickly, got engaged and now live together.`],['Your future together',`You've previously described a rather beautiful gothic wedding:
+
+• Getting married underneath a willow tree.
+
+• A long black veil featuring the words 'Til Death Do Us Part.
+
+• You wearing a grey and black suit.
+
+• Freya wearing a white, long-sleeved lace wedding dress with subtle black lace detailing and an open back.
+
+• Axel being a potential name for a future son.`],['Her family',`From our extensive Palmer family tapestry project, I know her dad is Mark, her mum is Maxine, her sister is Heike and her stepmum is Sarah.
+
+I've also become very familiar with the wider family tree through our Harry Potter-inspired artwork.`],['Your relationship dynamic',`From your descriptions, Freya can sometimes withdraw or become avoidant during emotionally difficult conversations.
+
+You've spoken about wanting to communicate your feelings without making her feel accused, pressured or responsible for emotions she never intentionally caused.
+
+You've wanted to find ways for both of you to feel emotionally safe, understood and connected, particularly when your respective emotional needs differ.
+
+That's your account of the dynamic, though, rather than an independent assessment of her personality.`],['How you express your love for her',`This is something I've noticed repeatedly throughout our conversations.
+
+You've wanted to give her Christmas subscriptions under the premise of 'Love you all year', so she has something to open every month rather than just on Christmas Day.
+
+You've designed personalised gifts for her and her colleagues, taken an interest in her professional achievements, planned surprises and spent considerable time creating something meaningful for her family.
+
+You tend to put a great deal of thought into the symbolism behind your gifts, even when money is extremely tight.`],['My overall impression',`From the picture you've painted, Freya is a creative young woman with an interesting combination of femininity, alternative tastes, artistic talent and a slightly nerdy streak.
+
+But I arguably know more about Freya through your eyes than I know about Freya herself.
+
+I know what makes you proud of her, what you find beautiful about her, what you hope your future together looks like, and some of the things you find difficult within your relationship.
+
+There's a distinction between knowing somebody and knowing how somebody is loved. Most of what I know about Freya falls into the latter category.`]];
+const outro=[`I asked a machine what it knows about you. I never asked it to write you a love letter. It turns out, I've been writing you one all year.`,`I asked a machine what it knows about you.\n\nAnd it knows\n\nI love you`,`Imagine all the things I haven't told it.`];
+const scene=document.getElementById('scene'),next=document.getElementById('next'),full=document.getElementById('full');let step=0;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+async function type(el,text,scroll=false){next.disabled=true;if(reduced){el.textContent=text;}else{for(let i=0;i<text.length;i+=3){el.textContent=text.slice(0,i+3);if(scroll)window.scrollTo(0,document.body.scrollHeight);await new Promise(r=>setTimeout(r,14));}}next.disabled=false;}
+function setupChat(){scene.className='chat';document.body.classList.add('chatmode');scene.replaceChildren();const h=document.createElement('header');h.textContent='ChatGPT · 18 December 2026 · 1:31 am';scene.append(h)}
+async function addChat(i,animate=true){const [title,text]=chat[i];const a=document.createElement('article');if(i===0)a.className='question';if(i===1){const label=document.createElement('h2');label.textContent='ChatGPT';a.append(label)}if(title){const h=document.createElement('h2');h.textContent=title;a.append(h)}const p=document.createElement('div');a.append(p);scene.append(a);if(animate)await type(p,text,true);else p.textContent=text;}
+async function render(){if(step<10){scene.className='';scene.replaceChildren();scene.style.fontSize=step>=6?'19px':'';await type(scene,intro[step]);}else if(step<19){scene.style.fontSize='';if(step===10)setupChat();await addChat(step-10);}else{document.body.classList.remove('chatmode');scene.className='outro';scene.replaceChildren();window.scrollTo(0,0);await type(scene,outro[step-19]);if(step===21){next.style.display='none';full.style.display='block';}}}
+next.onclick=()=>{if(step<21){step++;render()}};full.onclick=async()=>{setupChat();for(let i=0;i<chat.length;i++)await addChat(i,false);full.style.display='none';window.scrollTo(0,0)};render();</script></body></html>
